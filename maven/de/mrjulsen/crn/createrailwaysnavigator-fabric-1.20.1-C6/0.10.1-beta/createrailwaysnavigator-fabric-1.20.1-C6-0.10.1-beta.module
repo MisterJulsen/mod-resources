@@ -1,0 +1,235 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.mrjulsen.crn",
+    "module": "createrailwaysnavigator-fabric-1.20.1-C6",
+    "version": "0.10.1-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta.jar",
+          "url": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta.jar",
+          "size": 4666476,
+          "sha512": "2e58640c8a7346a2becaf43ead444610efd71de4466cd92b3e7f7e266d8d5645b3cfbd7ff7bc8d4d9b1e2057ad791c50123118290c1892d0d9139d1c02231e84",
+          "sha256": "3c0db34479db35bd36cc19c14cc49d08543bd0971edb9c948cffb1894e06a0fe",
+          "sha1": "4e6a8fd9d1f4b47c1bae434118bb3dea2c2b089c",
+          "md5": "1a0d1ee1f729072e30657615a1615467"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.eclipse.jetty.compression",
+          "module": "jetty-compression-server",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty",
+          "module": "jetty-server",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty.compression",
+          "module": "jetty-compression-gzip",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty.compression",
+          "module": "jetty-compression-common",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty",
+          "module": "jetty-http",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty",
+          "module": "jetty-io",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty",
+          "module": "jetty-util",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.15.11"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.90.4+1.20.1"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-fabric",
+          "version": {
+            "requires": "9.1.12"
+          }
+        },
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "com.terraformersmc",
+          "module": "modmenu",
+          "version": {
+            "requires": "7.2.2"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "8.0.0"
+          }
+        },
+        {
+          "group": "de.mrjulsen.mcdragonlib",
+          "module": "dragonlib-fabric",
+          "version": {
+            "requires": "1.20.1-beta-3.0.28"
+          }
+        },
+        {
+          "group": "com.simibubi.create",
+          "module": "create-fabric",
+          "version": {
+            "requires": "6.0.8.1+build.1744-mc1.20.1"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.20.1-fabric",
+          "version": {
+            "requires": "15.20.0.106"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta.jar",
+          "url": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta.jar",
+          "size": 4666476,
+          "sha512": "2e58640c8a7346a2becaf43ead444610efd71de4466cd92b3e7f7e266d8d5645b3cfbd7ff7bc8d4d9b1e2057ad791c50123118290c1892d0d9139d1c02231e84",
+          "sha256": "3c0db34479db35bd36cc19c14cc49d08543bd0971edb9c948cffb1894e06a0fe",
+          "sha1": "4e6a8fd9d1f4b47c1bae434118bb3dea2c2b089c",
+          "md5": "1a0d1ee1f729072e30657615a1615467"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta-sources.jar",
+          "url": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta-sources.jar",
+          "size": 30614,
+          "sha512": "23606664272edcdcefcb6509ebdfbd54081d5d4aeecb6864dfb845c2d20b198a9e37442fab2e72378ff9980a1ef74315359c023c40f087b271f2ade5385512b7",
+          "sha256": "607e421b2d6f985195c486f13e040b0cd2f06b729fd53deca3ced3b74bc0d850",
+          "sha1": "8ed762485c0500e571a4a73834ef793d64cb347e",
+          "md5": "02322963bd981954434708c246572f8f"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta-javadoc.jar",
+          "url": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta-javadoc.jar",
+          "size": 116471,
+          "sha512": "7440573d428fb0ca4b6c0c72c9b6b35f7e1fdf072f819a163ac06c4fa7346d6b5a7ae9625192f41121981194c7f0dce9f0bc1aa9a4b3223e944317e1448456b2",
+          "sha256": "0d4d54077698aa844233918f21c5745144b74ace7850cd745151f9d0d8e36596",
+          "sha1": "a474a52afc29ca9f797e0523db316a19b279c45a",
+          "md5": "dc6efc27840abde7242ab06ab5f8f588"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta-dev-shadow.jar",
+          "url": "createrailwaysnavigator-fabric-1.20.1-C6-0.10.1-beta-dev-shadow.jar",
+          "size": 2474573,
+          "sha512": "7f5938080dce0fb5cd452fee1fafff48ac88a011d9bc1056f7e155b4c47d8c2d186afe8e8eca9069fe3e47e4d68aef7800b001a5b7b9f848f18021cc7638c236",
+          "sha256": "3a5a680bdc72f42f2feeb66e374654885d232c25386fc68de8045d435bb0cca7",
+          "sha1": "a45c69ee9046325c3466cd1514716c7305238fc3",
+          "md5": "11c12f4d616f5d9f97558506f9f8f1e4"
+        }
+      ]
+    }
+  ]
+}
