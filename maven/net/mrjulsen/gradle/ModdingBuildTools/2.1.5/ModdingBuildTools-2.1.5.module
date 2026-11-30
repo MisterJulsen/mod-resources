@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.mrjulsen.gradle",
+    "module": "ModdingBuildTools",
+    "version": "2.1.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ModdingBuildTools-2.1.5.jar",
+          "url": "ModdingBuildTools-2.1.5.jar",
+          "size": 337246,
+          "sha512": "dabc9cc9e037b4639b9827f5793ab74c2e46afe445d66c0ee8ff96607dc322dab82e15da048938bd1bc2e1c710f2368d367ddfd403918ee318b5c26ca0216893",
+          "sha256": "d3e18b9b4a30fad7fac58254e1fd87194b2bc4c0b611ac568126a8834e4b5596",
+          "sha1": "3564b135c0d65880be3061485c34a14f81d279e0",
+          "md5": "7b750ccc20440c60ff5a0e5030d9a269"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ModdingBuildTools-2.1.5.jar",
+          "url": "ModdingBuildTools-2.1.5.jar",
+          "size": 337246,
+          "sha512": "dabc9cc9e037b4639b9827f5793ab74c2e46afe445d66c0ee8ff96607dc322dab82e15da048938bd1bc2e1c710f2368d367ddfd403918ee318b5c26ca0216893",
+          "sha256": "d3e18b9b4a30fad7fac58254e1fd87194b2bc4c0b611ac568126a8834e4b5596",
+          "sha1": "3564b135c0d65880be3061485c34a14f81d279e0",
+          "md5": "7b750ccc20440c60ff5a0e5030d9a269"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ModdingBuildTools-2.1.5-sources.jar",
+          "url": "ModdingBuildTools-2.1.5-sources.jar",
+          "size": 26501,
+          "sha512": "63d5eea5d8de04b41b20650e91a6cf78cb8a9ee482a995598dddd84320098e477cdc0eb6a284fd59694c4e92cb6b18b8ace42d8befad586bae2f3cfbd26e5a6e",
+          "sha256": "73cf7113c2d86c08f10e61ea7611322b588860bd3572c5403ed742e9b52e1476",
+          "sha1": "d6777eff6324dad535d302ab580b4fa315c60415",
+          "md5": "e3aff4521d8da908d55d4b84dc096a2a"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ModdingBuildTools-2.1.5-javadoc.jar",
+          "url": "ModdingBuildTools-2.1.5-javadoc.jar",
+          "size": 261,
+          "sha512": "e8b949213d919a41fc92d97f7e7f1b9f817ed89dcc0f95cf9fbab25f5c5acfab30ee0d6c03990ee896ce9837f827b758f8d5c43517a4c7fef6724cbddb1f26fc",
+          "sha256": "2b050987ecda0985cff03519b377a07bbba472ec2bb0c90a827f637dc6e0d727",
+          "sha1": "b89ec78339238669b73d2a075c03258a0c9b4d79",
+          "md5": "27888e3c4ee1290cd47ad9233f020adf"
+        }
+      ]
+    }
+  ]
+}
