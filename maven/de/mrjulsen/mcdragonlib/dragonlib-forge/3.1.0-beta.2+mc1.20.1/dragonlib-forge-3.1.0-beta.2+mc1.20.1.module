@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.mrjulsen.mcdragonlib",
+    "module": "dragonlib-forge",
+    "version": "3.1.0-beta.2+mc1.20.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "dragonlib-forge-3.1.0-beta.2+mc1.20.1.jar",
+          "url": "dragonlib-forge-3.1.0-beta.2+mc1.20.1.jar",
+          "size": 3454574,
+          "sha512": "d62dfe3183644a0fa1baa3cee0b1cb518302ec257d120e7898ef3bccf8fcc0acb8a07e3b93fe1ead23703fd78d0db3136170df78d4af57630b5dcd2a0d6c81dd",
+          "sha256": "d93a9a72edb5779e900be48c0b479d22b3ccd904fedc67e0ba4b05e0afc90b5f",
+          "sha1": "6bdda00457ab8e749c317542b1fd86928db01740",
+          "md5": "eb91947875482aa0e6f1f212b69003f7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.llamalad7",
+          "module": "mixinextras-forge",
+          "version": {
+            "requires": "0.5.3"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-forge",
+          "version": {
+            "requires": "9.1.12"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "time-control-303570",
+          "version": {
+            "requires": "5095704"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "configured-457570",
+          "version": {
+            "requires": "5180900"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dragonlib-forge-3.1.0-beta.2+mc1.20.1.jar",
+          "url": "dragonlib-forge-3.1.0-beta.2+mc1.20.1.jar",
+          "size": 3454574,
+          "sha512": "d62dfe3183644a0fa1baa3cee0b1cb518302ec257d120e7898ef3bccf8fcc0acb8a07e3b93fe1ead23703fd78d0db3136170df78d4af57630b5dcd2a0d6c81dd",
+          "sha256": "d93a9a72edb5779e900be48c0b479d22b3ccd904fedc67e0ba4b05e0afc90b5f",
+          "sha1": "6bdda00457ab8e749c317542b1fd86928db01740",
+          "md5": "eb91947875482aa0e6f1f212b69003f7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dragonlib-forge-3.1.0-beta.2+mc1.20.1-sources.jar",
+          "url": "dragonlib-forge-3.1.0-beta.2+mc1.20.1-sources.jar",
+          "size": 1369300,
+          "sha512": "c9cd450679358782d73e4e45a64325c4b8d50406dd6267f1252978df92df5635d5a2ac99a8299d945ed49fad4d5e76fa696873e9e49a89ee63a0e4d197d2a1ef",
+          "sha256": "a3c1867001e49fff4e0b0a6507ee662bd3f3cc17e12d67eb083d09055868a336",
+          "sha1": "e265330275b01c97b7db5aa7b8739d92ad614ee2",
+          "md5": "57866dbbae8904a7d12a1a8875c2f550"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dragonlib-forge-3.1.0-beta.2+mc1.20.1-javadoc.jar",
+          "url": "dragonlib-forge-3.1.0-beta.2+mc1.20.1-javadoc.jar",
+          "size": 183594,
+          "sha512": "3b4696c33e961b8fbc30bc11edf3e67be8bd18e949420a0457312623d59ce3390e1b126e866ee9ab26962f9b93acb0bd5c24fd203156201ba1bfa8295b6d5a0f",
+          "sha256": "9a9a52488490929e5bb91b5d90f063c3d056fdea4417c61136c08fd9c0110bb1",
+          "sha1": "53bd135ea540dbeb6c63dadb773f4125f215f9cb",
+          "md5": "ed002c0e738eccffd127286a5ab2b50f"
+        }
+      ]
+    }
+  ]
+}
