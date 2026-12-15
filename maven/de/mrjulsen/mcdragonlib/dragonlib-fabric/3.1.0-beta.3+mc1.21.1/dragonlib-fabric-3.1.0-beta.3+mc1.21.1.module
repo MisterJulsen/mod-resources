@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.mrjulsen.mcdragonlib",
+    "module": "dragonlib-fabric",
+    "version": "3.1.0-beta.3+mc1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "dragonlib-fabric-3.1.0-beta.3+mc1.21.1.jar",
+          "url": "dragonlib-fabric-3.1.0-beta.3+mc1.21.1.jar",
+          "size": 3924094,
+          "sha512": "eb83f5bfac90ffd9c60b9eb9084ed9dd4503fcc46a48c0362981bb75978c0db120ae525d0009242fc1d487a0acb689a620c24edcfe15364db53408556cfc4f6f",
+          "sha256": "0cb4633a7653e0ecc4b4f606963927ffbcf8e42b6b0f392041946882d76ce7ed",
+          "sha1": "24ab611c7ae658e398a2b6b59af51a82d865394f",
+          "md5": "49e9f5b192531933097c932d11e47858"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.llamalad7",
+          "module": "mixinextras-fabric",
+          "version": {
+            "requires": "0.5.3"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.7"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.102.0+1.21"
+          }
+        },
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-fabric",
+          "version": {
+            "requires": "13.0.6"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "21.1.1"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-fabric",
+          "version": {
+            "requires": "19.21.1.304"
+          }
+        },
+        {
+          "group": "com.terraformersmc",
+          "module": "modmenu",
+          "version": {
+            "requires": "11.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dragonlib-fabric-3.1.0-beta.3+mc1.21.1.jar",
+          "url": "dragonlib-fabric-3.1.0-beta.3+mc1.21.1.jar",
+          "size": 3924094,
+          "sha512": "eb83f5bfac90ffd9c60b9eb9084ed9dd4503fcc46a48c0362981bb75978c0db120ae525d0009242fc1d487a0acb689a620c24edcfe15364db53408556cfc4f6f",
+          "sha256": "0cb4633a7653e0ecc4b4f606963927ffbcf8e42b6b0f392041946882d76ce7ed",
+          "sha1": "24ab611c7ae658e398a2b6b59af51a82d865394f",
+          "md5": "49e9f5b192531933097c932d11e47858"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dragonlib-fabric-3.1.0-beta.3+mc1.21.1-sources.jar",
+          "url": "dragonlib-fabric-3.1.0-beta.3+mc1.21.1-sources.jar",
+          "size": 1175873,
+          "sha512": "1906bd1b7001e519e332e1d353e3d7a8f62a8f0459904eb910304065f0d23ef1e044035c45c835802df4a4143adb74bd9297c0b9b64681e4283f3b0b25b6c0b7",
+          "sha256": "d0e08c2452684408d152db488db5589cceea9ab63edceab63abe62425f451aa9",
+          "sha1": "bd0ae0481e1cfe21306d35eb88aaf32716116e5b",
+          "md5": "698fcf2da4368d06f04ec40989bb4c29"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dragonlib-fabric-3.1.0-beta.3+mc1.21.1-javadoc.jar",
+          "url": "dragonlib-fabric-3.1.0-beta.3+mc1.21.1-javadoc.jar",
+          "size": 309417,
+          "sha512": "39603a6b741cfd4d1c4238a737ed2fbf6612bcb50edcb1998b3ea6b6ad14697fd90b56d5baaf10b7894360df3a5a60b95fb728f468680074944efd106a789bb8",
+          "sha256": "9792e310800a82d4526b266a45aef1f680b3cb606ac32d7f1b36aef25dbc1841",
+          "sha1": "52d80e0662a52feade84c34b97d73cf64bbdbeb0",
+          "md5": "e3cef7517a5deda22fa6fd1681a459c3"
+        }
+      ]
+    }
+  ]
+}
