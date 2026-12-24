@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.mrjulsen.crn",
+    "module": "createrailwaysnavigator-neoforge",
+    "version": "0.10.2-beta+mc1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "createrailwaysnavigator-neoforge-0.10.2-beta+mc1.21.1.jar",
+          "url": "createrailwaysnavigator-neoforge-0.10.2-beta+mc1.21.1.jar",
+          "size": 4678699,
+          "sha512": "4b8c45fb340508c17ccc1fcdb44da6838f8cfd234980a2750be9b1e2aa3dce6d5b72f38a898ac1d32194ca144155b7e8b8a604b3db57cfdbafc386e112a8dd7c",
+          "sha256": "9e4e2ce67eb47f9254e56e2d3ac320e388d383ae7e047fb157ba253ac2eb6164",
+          "sha1": "fc1db3c1b698968c23124813e3d898e1f2e4dee3",
+          "md5": "0e2c8f154416fc46727c55f230991b78"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.simibubi.create",
+          "module": "create-1.21.1",
+          "version": {
+            "requires": "6.0.10-280"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ],
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "create-1.21.1",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "slim"
+            }
+          }
+        },
+        {
+          "group": "net.createmod.ponder",
+          "module": "ponder-neoforge",
+          "version": {
+            "requires": "1.0.82+mc1.21.1"
+          }
+        },
+        {
+          "group": "com.tterrag.registrate",
+          "module": "Registrate",
+          "version": {
+            "requires": "MC1.21-1.3.0+67"
+          }
+        },
+        {
+          "group": "dev.engine-room.flywheel",
+          "module": "flywheel-neoforge-1.21.1",
+          "version": {
+            "requires": "1.0.6"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-neoforge",
+          "version": {
+            "requires": "13.0.8"
+          }
+        },
+        {
+          "group": "de.mrjulsen.mcdragonlib",
+          "module": "dragonlib-neoforge",
+          "version": {
+            "requires": "1.21.1-beta-3.0.28"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "createrailwaysnavigator-neoforge-0.10.2-beta+mc1.21.1.jar",
+          "url": "createrailwaysnavigator-neoforge-0.10.2-beta+mc1.21.1.jar",
+          "size": 4678699,
+          "sha512": "4b8c45fb340508c17ccc1fcdb44da6838f8cfd234980a2750be9b1e2aa3dce6d5b72f38a898ac1d32194ca144155b7e8b8a604b3db57cfdbafc386e112a8dd7c",
+          "sha256": "9e4e2ce67eb47f9254e56e2d3ac320e388d383ae7e047fb157ba253ac2eb6164",
+          "sha1": "fc1db3c1b698968c23124813e3d898e1f2e4dee3",
+          "md5": "0e2c8f154416fc46727c55f230991b78"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createrailwaysnavigator-neoforge-0.10.2-beta+mc1.21.1-sources.jar",
+          "url": "createrailwaysnavigator-neoforge-0.10.2-beta+mc1.21.1-sources.jar",
+          "size": 1530337,
+          "sha512": "955a1468baf727523d535ae9701a2fe7c3f2ffbf0214cca661cf0333b2b59e679915fb0eeb1eac65e8cece5510be0d3eb735141b5aa36e2bf2db0470767f2ac3",
+          "sha256": "f89bdb14558f772ad7c3482161bd0b446a85479fdc3bcb930802b4c30d6bdfe5",
+          "sha1": "6fed5f6cce034922566afaee0d133b43aedfddcb",
+          "md5": "95312ab57253bb763ad2cb46bc781527"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createrailwaysnavigator-neoforge-0.10.2-beta+mc1.21.1-javadoc.jar",
+          "url": "createrailwaysnavigator-neoforge-0.10.2-beta+mc1.21.1-javadoc.jar",
+          "size": 119444,
+          "sha512": "b080881eace4078872a0cd16a783ebc25ae59aa168992ce7c93c91278c5fdd962c1658ef2a6424496111aed56dbdd2033aa641f73530f1a552cf7042c79afdbb",
+          "sha256": "545991a9ef55236f44acb5d76d7f8dea4cc9cef95b070dbbd4f28397316c96dd",
+          "sha1": "f5a4212e4429d80e83170091f59d6bb81be89212",
+          "md5": "92f84dec53db9c4a7ca7f95f45867a36"
+        }
+      ]
+    }
+  ]
+}
