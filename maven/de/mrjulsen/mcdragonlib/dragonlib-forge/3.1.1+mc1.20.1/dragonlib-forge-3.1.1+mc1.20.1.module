@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.mrjulsen.mcdragonlib",
+    "module": "dragonlib-forge",
+    "version": "3.1.1+mc1.20.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "dragonlib-forge-3.1.1+mc1.20.1.jar",
+          "url": "dragonlib-forge-3.1.1+mc1.20.1.jar",
+          "size": 3527503,
+          "sha512": "9928f816682cd59495bb5b0bc32d7f352a1f383884d6687f09d4e0d055dce8072b6771f91f29c3e82138cefd86117580e119889f090e864c8e223689282719b5",
+          "sha256": "2f3024b8bee8c15c4cfe196dd76cbc2954c1d4e969f00b9b3b68618ba010f1d1",
+          "sha1": "c5d3e8fa672edc1d70485bdf2aab96693de1975c",
+          "md5": "b03e46c1c42ba80fc67e5c7ada226058"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.llamalad7",
+          "module": "mixinextras-forge",
+          "version": {
+            "requires": "0.5.3"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-forge",
+          "version": {
+            "requires": "9.1.12"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "time-control-303570",
+          "version": {
+            "requires": "5095704"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "configured-457570",
+          "version": {
+            "requires": "5180900"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.20.1-forge",
+          "version": {
+            "requires": "15.20.0.106"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dragonlib-forge-3.1.1+mc1.20.1.jar",
+          "url": "dragonlib-forge-3.1.1+mc1.20.1.jar",
+          "size": 3527503,
+          "sha512": "9928f816682cd59495bb5b0bc32d7f352a1f383884d6687f09d4e0d055dce8072b6771f91f29c3e82138cefd86117580e119889f090e864c8e223689282719b5",
+          "sha256": "2f3024b8bee8c15c4cfe196dd76cbc2954c1d4e969f00b9b3b68618ba010f1d1",
+          "sha1": "c5d3e8fa672edc1d70485bdf2aab96693de1975c",
+          "md5": "b03e46c1c42ba80fc67e5c7ada226058"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dragonlib-forge-3.1.1+mc1.20.1-sources.jar",
+          "url": "dragonlib-forge-3.1.1+mc1.20.1-sources.jar",
+          "size": 1414390,
+          "sha512": "e4075b7ca3af279e9cc5786e3b9b7af32b284725543ccd33f03be41bb817d2cecda6a4fa1cf0cd67a6ac34fa9e6490c30c360e0e074f0961f2e3cbb8ebefd4e4",
+          "sha256": "8b1227e647005d490608846eba48ef6717f86a784a967cf9b0cb7c0d12a22799",
+          "sha1": "eb3bb0d7df2a14de1b796908def453a196eb407f",
+          "md5": "11cf0ed769c977fb9d6158a703851c00"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dragonlib-forge-3.1.1+mc1.20.1-javadoc.jar",
+          "url": "dragonlib-forge-3.1.1+mc1.20.1-javadoc.jar",
+          "size": 183365,
+          "sha512": "bbbe2663827120b6b9ab6ae0b5b99750abec2a8af09517b027ac5f64cdd30e1bf36aa22ee7b9160991fc8bdbeb6fa034f8dc4aed55d4abe50d5145b3eac1a6f1",
+          "sha256": "3d69c70a5c48660f08c75b03fb0fd854b3f35104c6e2869c98e37e779f93e3c6",
+          "sha1": "5fb85236f2095ad6ed90732305ab5c0b82a372af",
+          "md5": "b1effb5ca8614566b2d49d677bd7b2b4"
+        }
+      ]
+    }
+  ]
+}
